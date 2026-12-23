@@ -34,6 +34,8 @@ Python, R, SQL, Excel, Git & GitHub, Jupyter, Pandas, NumPy, Matplotlib, Tidyver
 
 ### Projects
 
+## Projects
+- diabetes-risk-prediction - Clinical classification model for diabetes screening, recall improved from 0.54 to 0.78 via threshold tuning
 - rubric-review-examples - How I review AI evaluation rubrics for clarity and fairness
 - python-data-analysis - Exploratory analysis of restaurant tips data in Python
 
