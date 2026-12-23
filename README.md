@@ -1,10 +1,10 @@
 Hi, I'm Dr Taiwo Fasua, a licensed dentist and doctoral researcher in AI, based in UAE, focused on Clinical Data Science and Health AI. I build and evaluate AI for clinical use, from LLM safety and rubric-based evaluation to classification modelling in Python and SQL. My doctoral research develops chairside AI for early detection of diabetes and cardiovascular risk during dental consultations.
 
-I work across AI Data Annotation, Data Analysis, and Data Science — from labeling and evaluating AI outputs to analyzing data and building models in Python and R.
 
 ### What I do
 
 **Data Science**
+
 Python, Pandas, NumPy, scikit-learn, statistics, regression, classification, cross-validation, precision/recall, error analysis
 
 **Data Analysis**
